@@ -2,7 +2,7 @@ Lab 2 objective:
 --Build a pizza factory using a Java factory pattern. 
 --Also, to create an interesting scenario for running the pizza factory
 
-Tech Stack: 
+Tech Stack: \
 Java \
 Junit4 \
 Hamcrest 1.3\
