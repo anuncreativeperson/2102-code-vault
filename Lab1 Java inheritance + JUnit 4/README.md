@@ -13,10 +13,11 @@ This project for CS2102 Intro to Software Engineering has the user input the num
 My best guess, you'll download the zip file off github and open it up. From there open your IDE of choice and plug in the folder. 
 
 Using the program is way simpler:
-*javac -cp .:lib/* c/*.java u/*.java
-This will compile the project, make sure you're in the directory containing c, u, and lib. 
-*java -cp .:lib/*:c:u org.junit.runner.JUnitCore calcgasMPGTest 
-*java -cp .:lib/*:c:u org.junit.runner.JUnitCore calcMPGeTest
+javac -cp .:lib/* c/*.java u/*.java
+Compiles project
+javac -cp "c;lib\junit-4.13.2.jar;lib\hamcrest-core-1.3.jar" -d u u\HybridTest.java
+Compiles Unit tests
+java -cp "c;u;lib\junit-4.13.2.jar;lib\hamcrest-core-1.3.jar" org.junit.runner.JUnitCore HybridTest
 These will activate the unit tests/edge cases. They should all properly work.
 If you don't want to use terminal, then there should be green circled checkmarks near @Test. Just enter the U folder, click on one of the Test files and they will appear. 
 
