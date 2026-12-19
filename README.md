@@ -16,7 +16,7 @@ Lab 8: React quiz with scoring
 
 CLICK on any individual directory and that will guide you to the files that correspond with the lab. I recommend going through the READMEs and Lab Reports first to understand what the projects are. 
 
-## What every single lab should include:\
+## What every single lab should include:
 Lab Code\
 Lab Report (this has information detailing architecture and any software design patterns)\
 Unit Testing ( + funcitonal testing for Lab 8)\
