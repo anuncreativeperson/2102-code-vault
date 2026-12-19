@@ -13,7 +13,7 @@ Lab 4 Basic HTTP with Python Flask\
 (This is a placeholder, lab 5 was not completed during my time in the class)\
 Lab 6 REST endpoints\
 Lab 7 Thymeleaf quiz\
-Lab 8: React quiz with scoring
+Lab 8: React quiz with scoring (has its diagram in its readme because we were not required to create a lab report for it)
 
 CLICK on any individual directory and that will guide you to the files that correspond with the lab. I recommend going through the READMEs and Lab Reports first to understand what the projects are. 
 
