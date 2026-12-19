@@ -5,6 +5,7 @@ We were tasked with essentially compiling every single lab we did this year into
 # Introduction
 ## Please be aware projects require their own individual tech stack, more details inside the read me. 
 Every project is numbered, the lower the number the earlier in the year it was made.\
+
 Lab 1 Java inheritance + JUnit 4\
 Lab 2 Factory pattern\
 Lab 3 Maven\
