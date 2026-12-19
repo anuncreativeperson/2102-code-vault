@@ -1,6 +1,14 @@
 This labs objective was:
 "To learn how to use java interfaces, github and junit4"
 
+The Tech Stack for this lab:
+Java
+Hamcrest 1.3
+Junit4
+
+<img width="723" height="886" alt="image" src="https://github.com/user-attachments/assets/78da021f-d78b-4297-b0f3-21715baa380b" />
+
+
 From my understanding of the lab we were only allowed to use 4 classes that being the two interfaces(Gas and Electric), a main class called CarRunner and the Hybrid class. 
 
 The two interfaces are exactly the same as the lab, CarRunner uses java Scanner to read inputs from the terminal. Ideally, I would have liked to create seperate classes for Gas and Electric, so that the user could pick between the different "modes". I felt like this would have made the terminal ui less complicated and seperating the math would have been really useful as the code wouldnt have relyed heavily on what came before it or was happening sequentially. 
