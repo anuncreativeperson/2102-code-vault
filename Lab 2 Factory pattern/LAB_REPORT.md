@@ -2,6 +2,14 @@ Lab 2 objective:
 --Build a pizza factory using a Java factory pattern. 
 --Also, to create an interesting scenario for running the pizza factory
 
+Tech Stack: 
+Java \
+Junit4 \
+Hamcrest 1.3\
+Factory Pattern
+
+<img width="764" height="733" alt="image" src="https://github.com/user-attachments/assets/2b9413fd-8fb0-4431-a382-fdc2a2b854f8" />
+
 The pizza factory outputs a few pizza options in the terminal and takes an input using Scanner and passes it along to PizzaFactory as pizzatype. PizzaType is used in the Switch statement as the variable that decides what pizza you choose. From there it goes to your pizza's class and constructs your pizza using the functions it inherited from PizzaMaking. It returns the constructed pizza back to PizzaStore where it proceeds to call your pizza's function one by one, outputting the results into the terminal. 
 
 The only notable implementations I can think of is Scanner for input reading. Last time, I found out many of my friends decided to hardcode their solutions using the example provided in Lab 1. I believe this time there will be more usage of scanner since there isn't an example to follow in this one. If it counts, I tried to add funny scenarios in each of pizza classes. Although the extent of this is just me changing the output string. 
