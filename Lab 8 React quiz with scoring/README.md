@@ -10,14 +10,14 @@
 Created for CSE2102. Lab 8 served as my intorduction to React. You'll find every objective completed to the best of my ability. Scoring was refactored and placed inside a controller folder. A new page was added that shows the results, this is place replaced the alerts that showed up every time you clicked on an answer or done. Both unit testing(scoreController.test.js) and functional testing(app.test.js) was added. The brifley mentioned 4th objective of making it look pretty can be seen in the changes to font size and color in the results page. Along with unique phrases for every possible test score to add humor, what has more beauty than good natural laughter (copium??)
 
 Tech stack:\
-React 18
-Create React App via react-scripts
-JavaScript (ES6+), JSX
-CSS for styling
-JSON for quiz questions
-Class components and local React state
-Jest / React Testing Library for unit/component tests
-Mocha, Chai, and Selenium WebDriver for browser/system tests
+React 18 \
+Create React App via react-scripts\
+JavaScript (ES6+), JSX\
+CSS for styling\
+JSON for quiz questions\
+Class components and local React state\
+Jest / React Testing Library for unit/component tests\
+Mocha, Chai, and Selenium WebDriver for browser/system tests\
 Web Vitals for performance reporting
 
 <img width="915" height="724" alt="image" src="https://github.com/user-attachments/assets/5949ff6c-854b-4cf4-8af2-acb3276f8484" />
